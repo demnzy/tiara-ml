@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Private raw/processed datasets, memory bundles, and personal configs
+data/
+outputs/
+kaggle_stage*/
+contacts_tiers.json
+profile_facts.json
+live_facts.json
+*memory_bundle*.json
+
+# Model checkpoints & quantized weights
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Environment & credentials
+.env
+.env.*
+!.env.example

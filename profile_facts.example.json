@@ -1,0 +1,19 @@
+{
+  "owner_name": "YourName",
+  "full_name": "Your Full Name",
+  "aliases": ["YourName", "Your Handle"],
+  "facts": [
+    {
+      "key": "identity.full_name",
+      "category": "identity",
+      "fact": "Full name is Your Full Name (GitHub: yourhandle).",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "key": "education.level",
+      "category": "education",
+      "fact": "300-level Engineering student.",
+      "updated_at": "2026-12-13"
+    }
+  ]
+}

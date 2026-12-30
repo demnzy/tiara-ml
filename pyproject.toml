@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiara-ml"
+version = "0.1.0"
+description = "Chat ingestion, relationship-aware preprocessing, and free QLoRA fine-tuning pipeline for Project Tiara"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+tiara-preprocess = "tiara_ml.preprocess:main"
+tiara-eval = "tiara_ml.eval_voice:main"
+tiara-validate = "tiara_ml.validate_model:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tiara_ml*"]
